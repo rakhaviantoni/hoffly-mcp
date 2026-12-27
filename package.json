@@ -1,0 +1,20 @@
+{
+  "name": "hoffly-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP setup guide, client configurations, and prompts for Hoffly (https://hoffly.com/api/mcp).",
+  "homepage": "https://hoffly.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rakhaviantoni/hoffly-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hoffly",
+    "client-portal",
+    "approvals",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT"
+}

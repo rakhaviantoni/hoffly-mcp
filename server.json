@@ -1,0 +1,15 @@
+{
+  "name": "hoffly",
+  "displayName": "Hoffly MCP",
+  "description": "Query pending client approvals, open revision notes, inbound email triage, and studio workload from your Hoffly workspace.",
+  "homepage": "https://hoffly.com",
+  "documentation": "https://hoffly.com/integrations",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://hoffly.com/api/mcp"
+  },
+  "authentication": {
+    "type": "bearer",
+    "header": "Authorization"
+  }
+}
