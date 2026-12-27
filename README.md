@@ -52,6 +52,7 @@ Connect to my Hoffly workspace via MCP (https://hoffly.com/api/mcp) and show me 
 | `list_pending_approvals` | Pro & Team | Surface deliverables currently waiting on client or lead sign-off |
 | `get_project_summary` | Pro & Team | Inspect deliverables, versions, comments, and deadlines for a project |
 | `list_recent_email_triage` | Pro & Team | Review summarized client emails, revision drafts, and scope-change alerts |
+| `migrate_projects` | Pro & Team | Parse Frame.io, Filestage, ClickUp, Asana, Jira, or Notion exports and import projects & deliverables (`dryRun` supported) |
 | `get_agency_workload` | Team | Summarize pending approvals and revision load across team members |
 | `list_client_activity_digest` | Team | Review recent client portal visits, comments, and sign-off activity |
 
